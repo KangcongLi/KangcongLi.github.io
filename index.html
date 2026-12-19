@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kangcong Li | Fudan University</title>
   <meta name="author" content="Kangcong Li">
-  <meta name="description" content="Kangcong Li, master’s student at Fudan University and incoming PhD student at the University of Hong Kong in 2027. Research on model memory, long-horizon reasoning, and AI agents.">
+  <meta name="description" content="Kangcong Li is a master’s student at Fudan University studying model memory, long-horizon reasoning, and AI agents.">
   <meta name="theme-color" content="#fdfcfa">
-  <link rel="icon" href="assets/avatar.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/kl-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/kl-180.png">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
 </head>
@@ -19,6 +20,7 @@
       <a href="#publications">Publications</a>
       <a href="#education">Education</a>
       <a href="#honors">Honors</a>
+      <a class="cv-link" href="assets/Kangcong-Li-CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="Curriculum vitae (PDF)" title="Curriculum vitae (PDF)">CV<svg aria-hidden="true" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
     </div>
   </nav>
 
@@ -78,7 +80,7 @@
     <main>
       <section id="about">
         <h2>About</h2>
-        <p>I’m a master’s student in Electronic Engineering at <a href="https://www.fudan.edu.cn/en/">Fudan University</a>, advised by Prof. <a href="https://eetchen.github.io/">Tao Chen</a>. I’m currently collaborating with Prof. <a href="https://lingkai-kong.com/">Lingkai Kong</a> at the <a href="https://www.hku.hk/">University of Hong Kong (HKU)</a>, where I’ll start my PhD in 2027.</p>
+        <p>I’m a master’s student in Electronic Engineering at <a href="https://www.fudan.edu.cn/en/">Fudan University</a>, advised by Prof. <a href="https://eetchen.github.io/">Tao Chen</a>.</p>
         <p>During two internships at <a href="https://www.shlab.org.cn/">Shanghai AI Laboratory</a>, I worked with <a href="https://scholar.google.com/citations?user=8kHKkkYAAAAJ&amp;hl=en">Hangfan Zhang</a> and <a href="https://shuyuehu.github.io/index.html">Shuyue Hu</a> on agent memory, and with <a href="https://scholar.google.com/citations?user=jrX2FekAAAAJ&amp;hl=en">Qihao Zheng</a> and <a href="https://cf-song.github.io/">Chunfeng Song</a> on long-context language models.</p>
         <p>I study <strong>model memory</strong> and <strong>long-horizon reasoning</strong>. I’m interested in how models recall details from long texts and videos, and how agents learn from earlier attempts as they work through a task.</p>
         <ul class="topics">
@@ -92,7 +94,7 @@
           </li>
           <li>
             <strong>AI Agents &amp; Test-Time Learning</strong>
-            <span><a href="#rettt">ReTTT</a>, <a href="#self-harness">Self-Harness</a>, <a href="#when-agents-fail">When Agents Fail</a></span>
+            <span><a href="#rettt">ReTTT</a>, <a href="#self-harness">Self-Harness</a>, <a href="#when-agents-fail">When Agents Fail (ICLR 2027)</a></span>
           </li>
         </ul>
       </section>
@@ -103,7 +105,8 @@
           <button hidden type="button" aria-expanded="false" aria-controls="updates">Show all</button>
         </div>
         <ul id="updates">
-          <li><time datetime="2026-10">2026/10</time><span>We posted two preprints on AI agents, <a href="#rettt">ReTTT</a> and <a href="#when-agents-fail">When Agents Fail</a>.</span></li>
+          <li><time datetime="2026-12">2026/12</time><span>Our paper <a href="#when-agents-fail">When Agents Fail</a> was accepted at <strong>ICLR 2027</strong>.</span></li>
+          <li><time datetime="2026-10">2026/10</time><span>We shared <a href="#rettt">ReTTT</a>, our work on how agents learn from feedback during a task.</span></li>
           <li><time datetime="2026-10">2026/10</time><span>The <strong>NeurIPS 2026</strong> version of <a href="#freshmem">FreshMem</a> is available on <a href="https://arxiv.org/abs/2602.01683">arXiv</a>.</span></li>
           <li><time datetime="2026-06">2026/06</time><span>We introduced <a href="#self-harness">Self-Harness</a>, a way for agents to improve their own tools and instructions.</span></li>
           <li><time datetime="2026-05">2026/05</time><span>I joined the Agent System Center at <a href="https://www.shlab.org.cn/">Shanghai AI Laboratory</a> as a research intern.</span></li>
@@ -169,6 +172,22 @@
           </div>
         </article>
 
+        <article id="when-agents-fail">
+          <a class="thumbnail" href="assets/papers/when-agents-fail.webp" aria-label="Enlarge figure for When Agents Fail: Model or Harness–Who’s to Blame?">
+            <img src="assets/papers/when-agents-fail.webp" width="1560" height="496" alt="Charts comparing model–harness fit, performance across models, and token use." loading="lazy">
+          </a>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2610.32483">When Agents Fail: Model or Harness–Who’s to Blame?</a></h3>
+            <p>We analyze 52,168 agent trajectories to measure how pairing a model with different harnesses affects task completion and token use.</p>
+            <p class="authors">Shao Zhang, Hangfan Zhang, Yuanyuan Shi, Hao Li, Min-Le Su, <strong>Kangcong Li</strong>, Jingping Wang, Chunjiang Mu, Chen Zhang, Yang Chen, Bo Zhang, Shuyue Hu</p>
+            <p class="resources">
+              <a href="https://arxiv.org/abs/2610.32483">[arXiv]</a>
+              <a href="https://arxiv.org/pdf/2610.32483">[PDF]</a>
+            </p>
+            <p class="venue">ICLR 2027</p>
+          </div>
+        </article>
+
         <article id="curvestream">
           <a class="thumbnail" href="assets/papers/curvestream.webp" aria-label="Enlarge figure for CurveStream: Boosting Streaming Video Understanding in MLLMs via Curvature-Aware Hierarchical Visual Memory Management">
             <img src="assets/papers/curvestream.webp" width="1560" height="959" alt="CurveStream scores incoming video frames and routes them to different levels of visual memory." loading="lazy">
@@ -220,22 +239,6 @@
           </div>
         </article>
 
-        <article id="when-agents-fail">
-          <a class="thumbnail" href="assets/papers/when-agents-fail.webp" aria-label="Enlarge figure for When Agents Fail: Model or Harness—Who’s to Blame?">
-            <img src="assets/papers/when-agents-fail.webp" width="1560" height="496" alt="Charts comparing model–harness fit, performance across models, and token use." loading="lazy">
-          </a>
-          <div>
-            <h3><a href="https://arxiv.org/abs/2610.32483">When Agents Fail: Model or Harness—Who’s to Blame?</a></h3>
-            <p>We analyze 52,168 agent trajectories to measure how pairing a model with different harnesses affects task completion and token use.</p>
-            <p class="authors">Shao Zhang, Hangfan Zhang, Yuanyuan Shi, Hao Li, Min-Le Su, <strong>Kangcong Li</strong>, Jingping Wang, Chunjiang Mu, Chen Zhang, Yang Chen, Bo Zhang, Shuyue Hu</p>
-            <p class="resources">
-              <a href="https://arxiv.org/abs/2610.32483">[arXiv]</a>
-              <a href="https://arxiv.org/pdf/2610.32483">[PDF]</a>
-            </p>
-            <p class="venue">arXiv preprint, 2026</p>
-          </div>
-        </article>
-
         <article id="mldr-kd">
           <a class="thumbnail" href="assets/papers/mldr-kd.webp" aria-label="Enlarge figure for Multi-Level Decoupled Relational Distillation for Heterogeneous Architectures">
             <img src="assets/papers/mldr-kd.webp" width="1560" height="764" alt="MLDR-KD combines fine-grained relation alignment with multi-scale feature fusion." loading="lazy">
@@ -256,7 +259,6 @@
       <section class="records" id="education">
         <h2>Education</h2>
         <ul>
-          <li><span><strong>Incoming PhD student, The University of Hong Kong</strong></span><small>Starting in 2027</small></li>
           <li><span><strong>M.E., Fudan University</strong> · Electronic Engineering<br>Advised by <a href="https://eetchen.github.io/">Prof. Tao Chen</a></span><small>Sep 2024 – Jun 2027 (expected)</small></li>
           <li><span><strong>B.E., Fudan University</strong> · Electronic Engineering</span><small>Sep 2020 – Jun 2024</small></li>
         </ul>

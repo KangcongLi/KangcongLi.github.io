@@ -19,7 +19,7 @@ if ("ResizeObserver" in window) {
   }).observe(profile);
 }
 
-const navigation = Array.from(document.querySelectorAll("nav a"));
+const navigation = Array.from(document.querySelectorAll('nav a[href^="#"]'));
 const destinations = navigation.map(item => document.querySelector(item.hash));
 function syncNavigation() {
   const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4;

@@ -84,6 +84,8 @@ nav a {
 }
 nav a:is(:hover,[aria-current]), .contacts a:hover, .topics a:hover { color: var(--blue); }
 nav a:hover { text-decoration: none; }
+nav a.cv-link { white-space: nowrap; color: var(--blue); font-weight: 600; }
+.cv-link svg { margin-left: 3px; vertical-align: 1px; }
 
 .columns {
   display: grid;
@@ -251,7 +253,7 @@ html:has(dialog[open]) { overflow: hidden; }
   .resources a { padding-block: 5px; margin-right: 8px; }
   #publications .heading { margin-bottom: 12px; display: block; }
 }
-@media (max-width: 365px) {
+@media (max-width: 400px) {
   nav .page-width { gap: 0; justify-content: space-between; width: calc(100% - 24px); }
   nav a { font-size: 14px; }
   .page-width { width: calc(100% - 32px); }
